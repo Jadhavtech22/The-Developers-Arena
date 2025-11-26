@@ -1,0 +1,315 @@
+:root {
+  --bg-1    : #081226;
+  /* very dark navy */
+  --bg-2    : #0b1b2b;
+  --card    : #0f2435;
+  --muted   : #93a6b8;
+  --accent  : #4dd0e1;
+  --accent-2: #7c4dff;
+  --glass   : rgba(255, 255, 255, 0.04);
+}
+
+:root.light {
+  --bg-1    : #f2f7fb;
+  --bg-2    : #eef6ff;
+  --card    : #ffffff;
+  --muted   : #64748b;
+  --accent  : #2563eb;
+  --accent-2: #06d6a0;
+  --glass   : rgba(2, 6, 23, 0.02);
+}
+
+* {
+  box-sizing : border-box;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0
+}
+
+:root,
+html {
+  background: var(--bg-1);
+  color     : #e6f0f8
+}
+
+html.dark,
+body.dark {
+  background: var(--bg-1);
+  color     : #e6f0f8
+}
+
+.cc-app {
+  max-width: 1100px;
+  margin   : 28px auto;
+  padding  : 18px
+}
+
+.cc-header {
+  display        : flex;
+  justify-content: space-between;
+  align-items    : center;
+  gap            : 12px;
+  margin-bottom  : 18px
+}
+
+.cc-header h1 {
+  margin   : 0;
+  font-size: 1.3rem
+}
+
+.muted {
+  color: var(--muted)
+}
+
+.header-actions {
+  display    : flex;
+  gap        : 10px;
+  align-items: center
+}
+
+/* Switch */
+.switch {
+  position: relative;
+  display : inline-block;
+  width   : 48px;
+  height  : 28px
+}
+
+.switch input {
+  opacity: 0;
+  width  : 0;
+  height : 0
+}
+
+.slider {
+  position     : absolute;
+  cursor       : pointer;
+  top          : 0;
+  left         : 0;
+  right        : 0;
+  bottom       : 0;
+  background   : rgba(255, 255, 255, 0.06);
+  border-radius: 999px;
+  transition   : .2s
+}
+
+.slider:before {
+  content      : '';
+  position     : absolute;
+  height       : 20px;
+  width        : 20px;
+  left         : 4px;
+  top          : 4px;
+  background   : white;
+  border-radius: 50%;
+  transition   : .2s
+}
+
+.switch input:checked+.slider {
+  background: linear-gradient(90deg, var(--accent), var(--accent-2))
+}
+
+.switch input:checked+.slider:before {
+  transform: translateX(20px)
+}
+
+/* layout */
+.cc-main {
+  display              : grid;
+  grid-template-columns: 1fr 360px;
+  gap                  : 18px
+}
+
+@media(max-width:980px) {
+  .cc-main {
+    grid-template-columns: 1fr
+  }
+}
+
+.card {
+  background   : linear-gradient(180deg, var(--card), rgba(0, 0, 0, 0.06));
+  border-radius: 12px;
+  padding      : 18px;
+  box-shadow   : 0 8px 30px rgba(2, 6, 23, 0.6);
+}
+
+/* Converter */
+.converter h2 {
+  margin-top: 0
+}
+
+.row {
+  display    : flex;
+  gap        : 12px;
+  align-items: center
+}
+
+.row.small {
+  align-items: flex-start
+}
+
+label {
+  display       : flex;
+  flex-direction: column;
+  flex          : 1
+}
+
+input[type="number"],
+input[type="search"],
+select {
+  padding      : 10px;
+  border-radius: 8px;
+  border       : none;
+  background   : var(--glass);
+  color        : inherit;
+  outline      : none
+}
+
+.btn {
+  padding      : 10px 14px;
+  border-radius: 8px;
+  background   : transparent;
+  border       : 1px solid rgba(255, 255, 255, 0.06);
+  color        : inherit;
+  cursor       : pointer
+}
+
+.btn.primary {
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  border    : none;
+  color     : #001
+}
+
+.btn.secondary {
+  background: transparent;
+  border    : 1px solid rgba(255, 255, 255, 0.06)
+}
+
+.btn.ghost {
+  background: transparent;
+  border    : 1px dashed rgba(255, 255, 255, 0.06)
+}
+
+.btn.tiny {
+  padding      : 6px 8px;
+  font-size    : 13px;
+  border-radius: 6px
+}
+
+/* result */
+.result {
+  margin-top   : 12px;
+  padding      : 12px;
+  border-radius: 8px;
+  background   : linear-gradient(90deg, rgba(77, 208, 225, 0.06), rgba(124, 77, 255, 0.06));
+  border-left  : 4px solid var(--accent);
+}
+
+/* history */
+.history {
+  margin-top: 14px
+}
+
+.hist-list {
+  list-style    : none;
+  padding       : 0;
+  margin        : 0;
+  display       : flex;
+  flex-direction: column;
+  gap           : 8px
+}
+
+.hist-list li {
+  background   : var(--glass);
+  padding      : 8px;
+  border-radius: 8px
+}
+
+/* Rates */
+.rates h2 {
+  margin-top: 0
+}
+
+.controls-row {
+  display      : flex;
+  gap          : 8px;
+  margin-bottom: 8px
+}
+
+.table-wrap {
+  max-height   : 420px;
+  overflow     : auto;
+  border-radius: 8px;
+  padding      : 6px;
+  background   : linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent)
+}
+
+.rates-table {
+  width          : 100%;
+  border-collapse: collapse;
+  color          : inherit
+}
+
+.rates-table th,
+.rates-table td {
+  padding      : 8px;
+  text-align   : left;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03)
+}
+
+.flag {
+  font-size: 18px
+}
+
+/* footer */
+.cc-footer {
+  margin-top     : 20px;
+  display        : flex;
+  justify-content: space-between;
+  color          : var(--muted);
+  font-size      : 13px
+}
+
+/* spinner */
+.cc-center {
+  min-height     : 60vh;
+  display        : flex;
+  flex-direction : column;
+  align-items    : center;
+  justify-content: center;
+  gap            : 12px
+}
+
+.spinner {
+  width           : 56px;
+  height          : 56px;
+  border-radius   : 50%;
+  border          : 6px solid rgba(255, 255, 255, 0.06);
+  border-top-color: var(--accent);
+  animation       : spin 1s linear infinite
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg)
+  }
+}
+
+/* responsive small tweaks */
+@media(max-width:720px) {
+  .controls-row {
+    flex-direction: column
+  }
+
+  .row {
+    flex-direction: column
+  }
+
+  .header-actions {
+    flex-direction: row
+  }
+}

@@ -1,0 +1,86 @@
+body {
+  margin: 0;
+  background: #0f172a;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  max-width: 1200px;
+  margin: auto;
+  padding: 25px;
+  text-align: center;
+}
+
+.grid {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card:hover {
+  background: #334155;
+  transform: translateY(-3px);
+}
+
+.details {
+  margin-top: 30px;
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.close {
+  margin-top: 10px;
+  padding: 8px 15px;
+  background: #38bdf8;
+  color: black;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.controls {
+  display: flex;
+  gap: 10px;
+  margin: 15px 0;
+  justify-content: center;
+}
+
+input, select {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+}
+
+.theme {
+  padding: 8px 15px;
+  background: #38bdf8;
+  color: black;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.dark {
+  background: #0a0f1e;
+  color: white;
+}
+
+.card {
+  transition: 0.3s;
+}
+
+.card:hover {
+  background: #334155;
+  cursor: pointer;
+  transform: translateY(-5px);
+}

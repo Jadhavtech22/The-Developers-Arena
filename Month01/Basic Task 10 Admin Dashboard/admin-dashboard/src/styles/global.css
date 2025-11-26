@@ -1,0 +1,71 @@
+:root {
+    --bg     : #f6f8fb;
+    --surface: #ffffff;
+    --muted  : #6b7280;
+    --accent : #2563eb;
+    --text   : #0f172a;
+}
+
+
+[data-theme='dark'] {
+    --bg     : #0b1220;
+    --surface: #071022;
+    --muted  : #9ca3af;
+    --accent : #60a5fa;
+    --text   : #e6eef8;
+}
+
+
+* {
+    box-sizing: border-box
+}
+
+html,
+body,
+#root {
+    height: 100%
+}
+
+body {
+    margin     : 0;
+    font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    background : var(--bg);
+    color      : var(--text);
+}
+
+
+.page-title {
+    font-size: 1.5rem;
+    margin   : 0 0 1rem
+}
+
+
+/* small helper */
+.sr-only {
+    position   : absolute;
+    width      : 1px;
+    height     : 1px;
+    padding    : 0;
+    margin     : -1px;
+    overflow   : hidden;
+    clip       : rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border     : 0
+}
+
+
+/* Buttons */
+.btn-primary {
+    background   : var(--accent);
+    color        : white;
+    border       : none;
+    padding      : 0.6rem 1rem;
+    border-radius: 8px;
+    cursor       : pointer
+}
+
+
+/* Layout helpers */
+.content-inner {
+    padding: 1.25rem
+}

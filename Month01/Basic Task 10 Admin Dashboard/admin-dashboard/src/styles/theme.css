@@ -1,0 +1,18 @@
+.theme-toggle {
+    background   : none;
+    border       : 1px solid rgba(0, 0, 0, 0.06);
+    padding      : 0.4rem;
+    border-radius: 8px;
+    cursor       : pointer
+}
+
+.theme-toggle-mobile {
+    display: none
+}
+
+@media (max-width:900px) {
+    .theme-toggle-mobile {
+        display: block;
+        margin : 1rem 0
+    }
+}

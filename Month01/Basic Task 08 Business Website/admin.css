@@ -1,0 +1,54 @@
+/* Save as admin.css */
+.admin-shell {
+    display   : flex;
+    min-height: 100vh
+}
+
+.sidebar {
+    width     : 220px;
+    background: #0f172a;
+    color     : white;
+    padding   : 20px
+}
+
+.sidebar h2 {
+    margin: 0 0 12px
+}
+
+.sidebar ul {
+    list-style: none;
+    padding   : 0
+}
+
+.sidebar li {
+    padding: 10px 0
+}
+
+.admin-main {
+    flex      : 1;
+    padding   : 20px;
+    background: #eef2f7
+}
+
+.cards {
+    display      : flex;
+    gap          : 12px;
+    margin-bottom: 18px
+}
+
+.stat {
+    background   : white;
+    padding      : 12px;
+    border-radius: 8px
+}
+
+.table-section table {
+    width          : 100%;
+    border-collapse: collapse
+}
+
+.table-section th,
+.table-section td {
+    padding      : 8px;
+    border-bottom: 1px solid #e6eef6
+}

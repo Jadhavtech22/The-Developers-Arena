@@ -1,0 +1,35 @@
+.users-table {
+    width          : 100%;
+    border-collapse: collapse
+}
+
+.users-table th,
+.users-table td {
+    padding   : 0.6rem 0.5rem;
+    text-align: left
+}
+
+.users-table thead th {
+    font-size: 0.85rem;
+    color    : var(--muted)
+}
+
+.users-table tbody tr:nth-child(even) {
+    background: rgba(0, 0, 0, 0.02)
+}
+
+.status {
+    padding      : 0.25rem 0.5rem;
+    border-radius: 999px;
+    font-size    : 0.85rem
+}
+
+.status.active {
+    background: rgba(34, 197, 94, 0.12);
+    color     : var(--accent)
+}
+
+.status.inactive {
+    background: rgba(220, 38, 38, 0.08);
+    color     : #dc2626
+}
